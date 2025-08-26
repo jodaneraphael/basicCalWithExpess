@@ -1,0 +1,17 @@
+{
+  "name": "express-app",
+  "version": "1.0.0",
+  "description": "servser site",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "Raph",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "css": "^3.0.0",
+    "express": "^5.1.0"
+  }
+}
