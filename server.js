@@ -33,21 +33,38 @@ app.post('/', function(req, res){
         return a / b;
     }
 
-    if(operation === "add"){
-        result = add(num1, num2);
+    switch(operation){
+        case "add":
+            result = add(num1, num2);
+            break;
+        case "sub":
+            result = sub(num1, num2);
+            break;
+        case "mul":
+            result = mul(num1, num2);
+            break;
+        case "div":
+            result = div(num1, num2);
+            break;
+        default:
+            result = "Invalid operation";
     }
-    else if(operation === "sub"){
-        result = sub(num1, num2);
-    }
-    else if(operation === "mul"){
-        result = mul(num1, num2);
-    }
-    else if(operation === "div"){
-        result = div(num1, num2);
-    }
-    else{
-        result = "Invalid operation";
-    }
+
+    // if(operation === "add"){
+    //     result = add(num1, num2);
+    // }
+    // else if(operation === "sub"){
+    //     result = sub(num1, num2);
+    // }
+    // else if(operation === "mul"){
+    //     result = mul(num1, num2);
+    // }
+    // else if(operation === "div"){
+    //     result = div(num1, num2);
+    // }
+    // else{
+    //     result = "Invalid operation";
+    // }
 
     res.send("<h3 style='text-align:center; color: white;background-color: black;padding: 10px;border-radius: 10px;';>The result of your computation is: " + result + "</h3>");
 });
